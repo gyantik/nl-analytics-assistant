@@ -1,0 +1,7 @@
+pandas
+numpy
+duckdb
+streamlit
+google-genai
+python-dotenv
+pytest
